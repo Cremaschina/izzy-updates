@@ -1,0 +1,52 @@
+{
+ "apps": [
+  {
+   "id": "inkstudio",
+   "icon": "🖋️",
+   "i18n": {
+    "it": {
+     "name": "Izzy Ink Studio",
+     "tag": "Beta",
+     "desc": "Applica tatuaggi, forme e pitture in 3D sugli avatar di 3DXChat, con simmetria e scelta della pelle, ed esportazione in alta qualità."
+    },
+    "en": {
+     "name": "Izzy Ink Studio",
+     "tag": "Beta",
+     "desc": "Apply 3D tattoos, shapes and paint to 3DXChat avatars, with symmetry, skin choice and high-quality export."
+    },
+    "es": {
+     "name": "Izzy Ink Studio",
+     "tag": "Beta",
+     "desc": "Aplica tatuajes, formas y pintura en 3D a los avatares de 3DXChat, con simetría, elección de piel y exportación en alta calidad."
+    },
+    "fr": {
+     "name": "Izzy Ink Studio",
+     "tag": "Bêta",
+     "desc": "Applique des tatouages, formes et peintures en 3D sur les avatars de 3DXChat, avec symétrie, choix de la peau et export haute qualité."
+    },
+    "de": {
+     "name": "Izzy Ink Studio",
+     "tag": "Beta",
+     "desc": "Bringt 3D-Tattoos, Formen und Bemalungen auf 3DXChat-Avatare, mit Symmetrie, Hautauswahl und hochwertigem Export."
+    },
+    "pt": {
+     "name": "Izzy Ink Studio",
+     "tag": "Beta",
+     "desc": "Aplica tatuagens, formas e pintura em 3D em avatares do 3DXChat, com simetria, escolha de pele e exportação em alta qualidade."
+    }
+   },
+   "build": {
+    "version": "0.3.5",
+    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-inkstudio-0.3.5.html.gz",
+    "sha256": "25c8c53f84dc9a17aee6f507ff41b000fa4b6da6c4fc0b9024dd09457577b36e",
+    "sig": "28ed2550f66276746f0a3a9b3708d61e2412d7444c305a22ffb9e6a52eb0fca335beb0458f8275a043818cbc2bf6f9aa9e2c8163e982db26a8c7a5513751690c"
+   }
+  }
+ ],
+ "launcher": {
+  "version": "1.0.0",
+  "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/EtherealLauncher-1.0.0.exe",
+  "sha256": "bc6eaf03cf6b20eabab1c54244f0f582e91c3d4c62f92b062ba9716a7b2b99f6",
+  "sig": "75306f5805ec135822629271a227d8bd380860be6762bb2fb7b2c65d1baf57565f2c56daaf0e714192dfceb0e66b261488169972fc6c3b75a9cb8719564b2707"
+ }
+}
