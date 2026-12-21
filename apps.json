@@ -2,7 +2,7 @@
  "apps": [
   {
    "id": "inkstudio",
-   "icon": "🖋️",
+   "icon": "✨",
    "i18n": {
     "it": {
      "name": "Izzy Ink Studio",
@@ -36,17 +36,11 @@
     }
    },
    "build": {
-    "version": "0.3.5",
-    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-inkstudio-0.3.5.html.gz",
-    "sha256": "25c8c53f84dc9a17aee6f507ff41b000fa4b6da6c4fc0b9024dd09457577b36e",
-    "sig": "28ed2550f66276746f0a3a9b3708d61e2412d7444c305a22ffb9e6a52eb0fca335beb0458f8275a043818cbc2bf6f9aa9e2c8163e982db26a8c7a5513751690c"
+    "version": "0.3.6",
+    "url": "https://github.com/Cremaschina/izzy-updates/Izzy-inkstudio-0.3.6.html.gz",
+    "sha256": "f4e2852de019e72a0aae27b7096387ddb60f2b2537f3ac8406f63addc42656d0",
+    "sig": "ce758728115a34a1356157828757f3e730ddd9161e907e593db3bfd4af09a06119c8a096bfff2232b9c7fd5cfef6644e0e040f48312d02df90ae9b257bbb2501"
    }
   }
- ],
- "launcher": {
-  "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/EtherealLauncher-1.0.0.exe",
-  "sha256": "bc6eaf03cf6b20eabab1c54244f0f582e91c3d4c62f92b062ba9716a7b2b99f6",
-  "sig": "75306f5805ec135822629271a227d8bd380860be6762bb2fb7b2c65d1baf57565f2c56daaf0e714192dfceb0e66b261488169972fc6c3b75a9cb8719564b2707"
- }
+ ]
 }
