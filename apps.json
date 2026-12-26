@@ -38,8 +38,8 @@
    "build": {
     "version": "0.4.5",
     "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-inkstudio-0.4.5.html.gz",
-    "sha256": "eb5d6ef27962e3f5f6ac09a250ae2bba0ebc26a6623ecd6ca43a650880d65fe9",
-    "sig": "73d825fd1ffd921403d8bb81aca878c115c42719f05704ff13318f71f7e75ecf6ca82b47b6cb60787026780e4f6ac4cbbb23e37489455293d77d876cfa07eb01"
+    "sha256": "3a6508941c7cbd3c3b2ced38feb6c329d46dca7879110fbc520a813225f41a7a",
+    "sig": "7f0f3e45371c5f42344212e826d249a61e6e8fda811e4155c5fadc4649224baa7103b3ccb0fbe9708a92976df4b7bb281b3ead75c5ab79e9edf3cf5b97d1030d"
    }
   }
  ]
