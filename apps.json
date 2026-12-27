@@ -41,6 +41,48 @@
     "sha256": "1d517c78c4c02b05d61bdbd6d58cc784cfdd2d0364794c7d92bcaff547f62f59",
     "sig": "4d8e0f6616f60fffdbfc151fb09ddaf3771a90416690361f86f75f6f0e60d3abd8c6f343faf340c78080e5959dfa5e072f743d7650b2883ebf30803f66c90103"
    }
+  },
+  {
+   "id": "profilestudio",
+   "icon": "📝",
+   "i18n": {
+    "it": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Crea e formatta i profili di 3DXChat: colori, stili, font, simboli e cornici con anteprima identica al gioco."
+    },
+    "en": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Create and style 3DXChat profiles: colors, styles, fonts, symbols and frames with a game-accurate preview."
+    },
+    "es": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Crea y da estilo a perfiles de 3DXChat: colores, estilos, fuentes, símbolos y marcos con vista previa fiel al juego."
+    },
+    "fr": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Créez et stylisez vos profils 3DXChat : couleurs, styles, polices, symboles et cadres avec aperçu fidèle au jeu."
+    },
+    "de": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Erstelle und gestalte 3DXChat-Profile: Farben, Stile, Schriften, Symbole und Rahmen mit spielgetreuer Vorschau."
+    },
+    "pt": {
+     "name": "Izzy Profile Studio",
+     "tag": "Beta",
+     "desc": "Crie e estilize perfis do 3DXChat: cores, estilos, fontes, símbolos e molduras com pré-visualização fiel ao jogo."
+    }
+   },
+   "build": {
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-profilestudio-1.0.0.html.gz",
+    "sha256": "dd2ba0f7545e1ec748bdff96e123a578b0ab2a3a3adba80228027e1e9fbf879d",
+    "sig": "86efc834bfda5011ce0fb567afd9dceede45955e5b4b5590e32e555ec11fd27ff8e97c3b8f7ba2304532fc2285c8674d20193f615101b59f76d827adc94cae08"
+   }
   }
  ]
 }
