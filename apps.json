@@ -36,10 +36,10 @@
     }
    },
    "build": {
-    "version": "0.5.2",
-    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-inkstudio-0.5.2.html.gz",
-    "sha256": "f909db0f04867afc18b49e4aeb1d60473f134b1f61ffe3ff322106f6615d3baf",
-    "sig": "69e95ae4833180034fbdcbb7bcd197648df52bc52ac5270aaa28f866eb74006cdec5cf65a945552be4641412cb480e42fd6c3656551cde84b0712f20211b2500"
+    "version": "0.5.3",
+    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-inkstudio-0.5.3.html.gz",
+    "sha256": "1d517c78c4c02b05d61bdbd6d58cc784cfdd2d0364794c7d92bcaff547f62f59",
+    "sig": "4d8e0f6616f60fffdbfc151fb09ddaf3771a90416690361f86f75f6f0e60d3abd8c6f343faf340c78080e5959dfa5e072f743d7650b2883ebf30803f66c90103"
    }
   }
  ]
