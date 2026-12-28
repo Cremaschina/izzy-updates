@@ -78,10 +78,10 @@
     }
    },
    "build": {
-    "version": "1.0.0",
-    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-profilestudio-1.0.0.html.gz",
-    "sha256": "dd2ba0f7545e1ec748bdff96e123a578b0ab2a3a3adba80228027e1e9fbf879d",
-    "sig": "86efc834bfda5011ce0fb567afd9dceede45955e5b4b5590e32e555ec11fd27ff8e97c3b8f7ba2304532fc2285c8674d20193f615101b59f76d827adc94cae08"
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/Cremaschina/izzy-updates/main/Izzy-profilestudio-1.0.1.html.gz",
+    "sha256": "f3b5621db687400f66108e68aa3546a3df84fb4ee639da2e34681047efc19027",
+    "sig": "e9bf8160f7a1d80ee844a791556d024a774a97fd5c70972b11c799808f9b1263879fa3556314235c80c6ca113305da5bc30d83e6516851606ee2661442ad9108"
    }
   }
  ]
